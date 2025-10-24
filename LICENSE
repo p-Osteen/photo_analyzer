@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2024 Inamullah Shah
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+**Ethical Use Disclaimer:**
+
+By using this software, you agree to be responsible for ensuring that its use complies with all applicable laws, regulations, and ethical guidelines regarding privacy, consent, and data protection.
+
+The software includes functionality to detect faces, gender, age, and NSFW content in images. It is the responsibility of the user to ensure that this software is used in a manner that respects the privacy and rights of individuals and does not infringe on any laws or ethical standards.
+
+The authors of this software are not responsible for any misuse, illegal activities, or harm resulting from the use of this software. You are solely responsible for obtaining the necessary consent and complying with applicable laws when using image processing technologies.
+
+**NSFW Content Disclaimer:**
+
+This software may be used to classify content as NSFW (Not Safe For Work). The detection of NSFW content may be subject to legal and regulatory requirements in your jurisdiction. Please ensure that you use this feature responsibly and in accordance with the law.
